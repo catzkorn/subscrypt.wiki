@@ -1,10 +1,11 @@
 ## Commit Messages
 
-Title and paragraph format.
-
-Capital letters.
+Commit messages should be written in a title and bulleted paragraph format (as below) using capitalisation. Title message should use imperitive language, and be 50 characters or less. 
 
 ```
-Example commit here
-
+charlotte@Charlottes-MBP subscrypt % git commit -m "Add X method to perform function.
+dquote> 
+dquote> - Change that has been made and justification to why.
+dquote> 
+dquote> - Change that has been made and justification to why."
 ```
