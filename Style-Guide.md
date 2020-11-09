@@ -1,6 +1,6 @@
 ## Commit Messages
 
-Commit messages should be written in a title and bulleted paragraph format (as below) using capitalisation. Title message should use imperitive language, and be 50 characters or less. Subject lines should not be ended with a period (.).
+Commit messages should be written in a title and bulleted paragraph format if required (example below). Commit messages should use capitalisation. Title message should use imperitive language, and be 50 characters or less. Subject lines should not be ended with a period (.).
 
 ```
 charlotte@Charlottes-MBP subscrypt % git commit -m "Add X method to perform function
