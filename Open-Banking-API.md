@@ -38,3 +38,15 @@
         - PSUOAuth2Security:
             - accounts
 ```
+
+## Response - 200AccountsAccountIdTransactionsRead:
+```yaml
+  200AccountsAccountIdTransactionsRead:
+    description: Transactions Read
+    headers:
+      x-fapi-interaction-id:
+        type: string
+        description: An RFC4122 UID used as a correlation id.
+    schema:
+      $ref: '#/definitions/OBReadTransaction6'
+```
