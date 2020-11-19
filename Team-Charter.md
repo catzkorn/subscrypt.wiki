@@ -1,3 +1,9 @@
+# The Team
+
+<img src="https://imgur.com/oePX1Wo.png" width="200" height="200"> <img src="https://imgur.com/YKZhxGt.png" width="200" height="200"> <img src="https://imgur.com/zBtpZ4o.png" width="200" height="200"> 
+
+Charlotte Brandhorst-Satzkorn --- Farhaan Ali --- Veronica Lee
+
 ### What are your individual goals?
 V: Learn Go, build a project I'm proud of (high quality code), work well as a team
 F: Be competent with Go, have a deployed web app, clean code, follow an agile development cycle (planning, estimating, etc.)
