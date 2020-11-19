@@ -26,13 +26,6 @@ I would like to specify the next date my subscription is due.
 ```
 As a user,
 So I can manage my subscriptions,
-I would like to associate a cost to my subscription.
-```
-
-
-```
-As a user,
-So I can manage my subscriptions,
 I would like to recieve an email when I have a subscription due.
 ```
 
