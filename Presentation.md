@@ -29,3 +29,4 @@ Presentation Notes:
   * Building up to be a proper API and design 
   * Spiked different new features like the open banking API  
   * Being adaptable because we have learnt core competencies in our course such as TDD and figuring out best practises in a new language like Go  Management of people
+* we did move towards coding on our own but not splitting up, like being on a call together constantly so we could still help solve issues quickly
