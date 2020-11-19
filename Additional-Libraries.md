@@ -1,12 +1,6 @@
+* [Decimals](https://github.com/shopspring/decimal) allows easy use "fixed point numbers", or "arbitrary precision numbers"
 
-Allows the use of decimals
-https://github.com/shopspring/decimal
-
-pgx drive for Postgres
-
-https://github.com/jackc/pgx
+* Database Driver specific for Postgres: [pgx](https://github.com/jackc/pgx)
 
 
-ICS files
-
-https://github.com/arran4/golang-ical
+* Creation of [ICS files](https://github.com/arran4/golang-ical)
