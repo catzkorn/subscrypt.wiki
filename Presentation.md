@@ -5,10 +5,9 @@ Presentation Notes:
    *  Why we did what we did?  Looking at industry trends  Showcase our ability to learn a new language and build a full application  Looking for a challenge (integrating APIs, a difficult language to learn) 
 
 2. Elevator pitch of the product (PROOF OF CONCEPT): (Farhaan) 
-
-  * What is the problem
-   * How are we solving it
-   * What is our product (key features, reminders email, loading subscriptions from bank account, custom API. (Link to any front end)) 
+   * What is the problem
+   * How are we solving it
+   * What is our product (key features, reminders email, loading subscriptions from bank account, custom API. (Link to any front end)) 
 
 3. Product Demo (Veronica)
 
