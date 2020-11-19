@@ -12,7 +12,7 @@ Presentation Notes:
 
 3. Product Demo (Veronica)
 
-   * Go to Heroku deployment 
+  * Go to Heroku deployment 
   * Show that we can add a users details
    * Show we can add our own subscription
   * Show that we can delete a subscription
